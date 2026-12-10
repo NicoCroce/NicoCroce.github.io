@@ -1,6 +1,6 @@
-# nico-croce-web
+# nicocroce.github.io
 
-Mi web personal: mi historia contada como una entrevista, con mis proyectos.
+Mi web personal (https://nicocroce.github.io): mi historia contada como una entrevista, con mis proyectos.
 
 Hecha con Vite, React y TypeScript.
 
