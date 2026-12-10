@@ -27,12 +27,12 @@ export function App() {
 
       <section className="hero">
         <h1 className="hero__title">
-          —Hablame<br />
-          <em>sobre vos.</em>
+          —Te cuento<br />
+          <em>sobre mí.</em>
         </h1>
         <p className="hero__lead">
-          Soy <strong>Nicolás Croce</strong>. Engineering Manager, desarrollador full stack y alguien que se toma en serio la IA
-          aplicada. Bajá: te lo cuento como en una charla.
+          Soy <strong>Nicolás Croce</strong>. Engineering Manager, arquitecto de software y líder técnico full stack. Hace años que
+          la IA aplicada es parte de mi flujo de trabajo.
         </p>
       </section>
 

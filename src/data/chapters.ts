@@ -15,11 +15,48 @@ export type Chapter = {
 
 export const CHAPTERS: Chapter[] = [
   {
+    "id": "cap-00",
+    "years": "2002",
+    "title": "La esencia",
+    "place": "La secundaria",
+    "question": "¿Cómo empezó todo?",
+    "answer": "A los 14 años empecé a programar en Visual Basic, digitalizando los proyectos de la secundaria: el primero fue un sistema para calcular cañerías de gas. Montaba servidores de Lineage, y ese juego me llevó a Java. Invertí el viaje de egresados para comprarme la mejor computadora del momento. Ya sabía que iba a ser ingeniero en sistemas.",
+    "kpi": "14",
+    "kpiLabel": "años, mi primer programa",
+    "tags": [
+      "Visual Basic",
+      "Java",
+      "Unreal"
+    ],
+    "detail": [
+      {
+        "heading": "Aprender de todo",
+        "items": [
+          "Programaba en Visual Basic para digitalizar trabajos de la escuela, como el cálculo de cañerías de gas.",
+          "Al mismo tiempo estudiaba inglés, había aprendido Corel y hacía cursos de reparador de PC."
+        ]
+      },
+      {
+        "heading": "Lineage, la puerta a Java",
+        "items": [
+          "Montaba servidores de Lineage y, por ese juego, empecé con Java.",
+          "Con Unreal creaba armas y armaduras para el juego."
+        ]
+      },
+      {
+        "heading": "Una decisión",
+        "items": [
+          "Invertí el viaje de egresados para comprarme la mejor computadora del momento. Tenía claro que mi futuro era ser ingeniero en sistemas."
+        ]
+      }
+    ]
+  },
+  {
     "id": "cap-01",
     "years": "2006 — 2012",
     "title": "El punto de partida",
     "place": "Rosario",
-    "question": "¿Cómo empezó todo?",
+    "question": "¿Cómo te convertiste en ingeniero?",
     "answer": "En 2006 me fui a Rosario a estudiar Ingeniería en Sistemas, y en 2012 me recibí con el mejor promedio de la provincia de Santa Fe. Mis primeros trabajos fueron videojuegos educativos en Unity y C#, mientras daba clases en la universidad.",
     "kpi": "#1",
     "kpiLabel": "promedio de Santa Fe",
@@ -49,6 +86,8 @@ export const CHAPTERS: Chapter[] = [
       {
         "heading": "Enseñar",
         "items": [
+          "Mientras estudiaba en la UAI fui ayudante de cátedra de Programación Orientada a Objetos durante dos años.",
+          "También colaboré para llevar adelante los proyectos de los estudiantes de tercer año de Analista en Sistemas.",
           "Docente de la Tecnicatura en Videojuegos de la UAI (2013–2016). Con dos ingenieros abrimos una cátedra optativa de Unity y C#.",
           "Como profesor particular diseñé la tesis de un grupo de Analistas en Sistemas: un sistema farmacéutico en .NET, C# y Entity Framework."
         ]
@@ -60,13 +99,14 @@ export const CHAPTERS: Chapter[] = [
     "years": "2012 — 2015",
     "title": "Del juego a la web",
     "place": "Making Sense · remoto",
-    "question": "¿Y cómo llegaste a la web?",
-    "answer": "Haciendo videojuegos vi que el mercado iba por otro lado, así que me pasé a la web. Empecé en front, en la época de Backbone y los primeros pasos de AngularJS, aprendiendo diseño al lado del head de diseño. En 2014 sumé Node.js y me hice full stack.",
+    "question": "¿Cómo llegaste al desarrollo web?",
+    "answer": "Haciendo videojuegos vi que el mercado se abría por otro lado, así que me pasé a la web. Empecé en front, en la época de Backbone y los primeros pasos de AngularJS, aprendiendo diseño al lado del head del área y diseño responsive con media queries. Pasé de hacer páginas a construir aplicaciones web. En 2014 sumé Node.js y comenzó mi camino full stack.",
     "kpi": "2014",
-    "kpiLabel": "el año que me hice full stack",
+    "kpiLabel": "el inicio de mi camino full stack",
     "tags": [
       "HTML",
       "CSS",
+      "Responsive",
       "AngularJS",
       "Node.js"
     ],
@@ -81,7 +121,8 @@ export const CHAPTERS: Chapter[] = [
       {
         "heading": "Lo que me dejó esa etapa",
         "items": [
-          "Trabajar todos los días con el head de diseño me dio criterio visual y de interacción. Es la base de todo lo que hice después con design systems.",
+          "Trabajar todos los días con el head del área me dio criterio visual y de interacción. Es la base de todo lo que hice después con design systems.",
+          "Aprendí los conceptos de media queries y diseño responsive, y a construir aplicaciones web, no solamente páginas.",
           "Aprender back no fue un cambio de rumbo: quería entender el producto completo, del pixel al dato.",
           "Durante esos años seguí dando clases y haciendo videojuegos en paralelo."
         ]
@@ -139,19 +180,59 @@ export const CHAPTERS: Chapter[] = [
     "title": "Tiendanube: formar un equipo",
     "place": "Engineering Manager & Tech Lead",
     "question": "Contame tu paso por Tiendanube.",
-    "answer": "Llegué como Engineering Manager y Tech Lead con un desafío: una sola app para web y mobile. Armé desde cero un equipo de 12 personas y elegimos React con Capacitor para tener un solo código y un solo design system. La app pasó de 2.2 a 4.9 estrellas.",
+    "answer": "Llegué como Engineering Manager y Tech Lead con un desafío: una sola app para web y mobile. Armé desde cero un equipo de 12 personas y elegimos React con Capacitor para tener un solo código y un solo design system. La app pasó de 2.2 a 4.9 estrellas, y con integración continua pasamos de deployar una vez por semana a 3 o 4 funcionalidades por día.",
     "kpi": "2.2 → 4.9",
     "kpiLabel": "estrellas de la app",
     "tags": [
       "React",
       "Capacitor",
-      "Microfrontends"
+      "Microfrontends",
+      "Liderazgo de equipos",
+      "Coordinación entre equipos",
+      "Comunicación asertiva",
+      "Feedback SBI",
+      "Planes de carrera",
+      "Performance review",
+      "CircleCI",
+      "GitHub Actions",
+      "Datadog",
+      "New Relic",
+      "Jira"
     ],
     "detail": [
       {
         "heading": "El equipo",
         "items": [
           "5 desarrolladores front, 3 back, 1 diseñador, 1 PM, 1 QA y 1 persona de contenido. Cada entrevista tenía una parte técnica y una cultural."
+        ]
+      },
+      {
+        "heading": "De técnico a manager",
+        "items": [
+          "Tiendanube fue mi punto de inflexión: llegué con un perfil muy técnico y ahí empecé a liderar personas. Fue una etapa de crecimiento mucho más humano.",
+          "Acompañé el crecimiento de la empresa de 126 a casi 1000 personas durante la pandemia: hice más de 140 entrevistas y ayudé a formar otros equipos, como producto y ventas."
+        ]
+      },
+      {
+        "heading": "Comunicación y feedback",
+        "items": [
+          "Fui el nexo entre los cerca de 15 equipos de la empresa y el administrador de Tiendanube: estaba en comunicación constante con sus PMs y managers y coordinaba toda la integración.",
+          "Trabajé mucho la comunicación asertiva: reducir el ruido, ser preciso con lo que quiero transmitir y entender el problema de fondo antes de explicarlo.",
+          "Doy feedback con el formato SBI (situación, comportamiento, impacto): concreto, cuidando las formas y planteando cada oportunidad de mejora como algo que ayuda a la otra persona a crecer."
+        ]
+      },
+      {
+        "heading": "Planes de carrera y performance review",
+        "items": [
+          "Formé parte de la primera instancia de performance review de la empresa y diseñé planes de carrera con tres ejes: cultura (humildad, apertura a recibir y dar feedback), procedimental (planificar, detectar rabbit holes, priorizar y decidir con y para el cliente) y técnico (estudio, evolución y nuevos desafíos).",
+          "Participé en el rediseño del esquema de compensación para ser más competitivos y sumar talento."
+        ]
+      },
+      {
+        "heading": "Herramientas de gestión",
+        "items": [
+          "Desde Tiendanube incorporé herramientas de planificación y comunicación que después llevé a itti: SMART goals, cinco porqués, diagrama de Ishikawa, Pareto 80/20, EDT, matriz RACI, ROI y matriz de Eisenhower.",
+          "Con dashboards en Datadog y New Relic, y métricas de producto en Amplitude y Google Analytics, pasé a decidir con un nivel más estratégico: qué necesitaba el cliente y cuáles eran sus dolores para resolverlos cuanto antes."
         ]
       },
       {
@@ -167,7 +248,7 @@ export const CHAPTERS: Chapter[] = [
       {
         "heading": "Operación",
         "items": [
-          "Integración continua con CircleCI y GitHub Actions.",
+          "Fui el responsable de la integración continua del administrador de Tiendanube, con CircleCI y GitHub Actions. Pasamos de deployar una vez por semana a deployar 3 o 4 funcionalidades de todos los equipos por día.",
           "Monitoreo de la salud de la app en Datadog y New Relic.",
           "Automaticé Jira y los reportes del equipo."
         ]
@@ -230,8 +311,8 @@ export const CHAPTERS: Chapter[] = [
     "years": "2024",
     "title": "De escritorio a la nube",
     "place": "Macrosistemas",
-    "question": "¿Cómo fue llevar un sistema de escritorio a la nube?",
-    "answer": "Una empresa de 1998, con su producto de escritorio en PowerBuilder, me pidió llevarla a la nube. Diseñé la arquitectura de punta a punta y creé Blendverse, la base de toda la plataforma. Como al principio trabajaba solo, armé mi propio arnés de agentes de IA para sumar manos.",
+    "question": "¿Qué es lo primero que considerás para construir solo?",
+    "answer": "Pienso en tres pilares: negocio, producto y equipo. Lo primero es entender el negocio y qué métricas vamos a mirar: el comportamiento de los clientes, el uso y la evolución del producto, y los errores registrados, para que el equipo sea proactivo y no reactivo. En Macrosistemas, una empresa de 1998 con su producto de escritorio en PowerBuilder, me pidieron llevarla a la nube. Diseñé la arquitectura de punta a punta y creé Blendverse, la base de toda la plataforma. Como al principio no tenía equipo, lo armé con IA: desarrolladores, QA y diseño como agentes, y yo delego, controlo y verifico el resultado final.",
     "kpi": "100%",
     "kpiLabel": "del sistema migrado a la web",
     "tags": [
@@ -241,6 +322,14 @@ export const CHAPTERS: Chapter[] = [
       "OpenCode"
     ],
     "detail": [
+      {
+        "heading": "Negocio, producto y equipo",
+        "items": [
+          "Negocio: es lo primero que considero. Entender qué necesita la empresa y por qué; acá, llevar a la nube un producto que vivía en escritorio desde 1998.",
+          "Producto: definir qué métricas miramos para verificar el comportamiento de los clientes, el uso y la evolución del producto. Y tener los errores evidenciados y registrados, para que el equipo sea proactivo y no reactivo.",
+          "Equipo: si no cuento con uno, lo armo con inteligencia artificial. Desarrolladores, QA y diseñadores como agentes, y yo soy quien delega, controla y verifica el resultado final."
+        ]
+      },
       {
         "heading": "El stack",
         "items": [
@@ -263,7 +352,7 @@ export const CHAPTERS: Chapter[] = [
           "Primero, un análisis de producto.",
           "Después, subagentes que analizan e implementan, y un agente padre que orquesta.",
           "Al final, checks de tipos y tests y, si todo pasa, el padre abre el pull request en GitHub.",
-          "Lo monté sobre OpenCode para que fuera lo más determinístico posible. Los desarrolladores que se sumaron lo adoptaron y aceleró mucho el trabajo."
+          "Lo monté sobre OpenCode para que fuera lo más determinístico posible. Los desarrolladores que se sumaron lo adoptaron y aceleró el desarrollo en más de un 300%. El principal cuello de botella era el diseño de interfaces gráficas, y una skill del arnés lo resolvía."
         ]
       },
       {
@@ -280,8 +369,8 @@ export const CHAPTERS: Chapter[] = [
     "years": "2024 — 2026",
     "title": "De 60 días a 4 minutos",
     "place": "itti · Ueno Bank · Onboarding B2B",
-    "question": "¿Cuál es el logro del que estás más orgulloso?",
-    "answer": "En itti formé desde cero el equipo de Onboarding de empresas de Ueno Bank. Dar de alta una empresa llevaba unos 60 días: rediseñamos el flujo completo y lo bajamos a menos de 4 minutos. Las EAS y unipersonales se abren en el momento, y lo presentamos al Ministro de Economía.",
+    "question": "¿Cuál fue tu desafío más grande en itti?",
+    "answer": "En itti formé desde cero el equipo de Onboarding de empresas de Ueno Bank. Dar de alta una empresa llevaba unos 60 días: rediseñamos el flujo completo y lo bajamos a menos de 4 minutos. Las EAS y unipersonales se abren en el momento, y lo presenté al Ministro de Economía.",
     "kpi": "4 min",
     "kpiLabel": "antes, unos 60 días",
     "tags": [
@@ -492,12 +581,13 @@ export const CHAPTERS: Chapter[] = [
     "title": "Lo que sigue",
     "place": "Chabás, Santa Fe · remoto",
     "question": "¿Qué buscás ahora?",
-    "answer": "Formo equipos y diseño arquitecturas de front a back. En el front trabajo con React, TypeScript, Capacitor y design systems; en el back, con Node.js, NestJS, Kotlin y AWS, sobre arquitectura hexagonal, DDD y eventos. Y llevo la IA al día a día del desarrollo con agentes, Spec-kit y MCP, midiendo su impacto.",
+    "answer": "Formo equipos y diseño arquitecturas de front a back. En el front trabajo con React, TypeScript, Capacitor, design systems y PWA con service workers y push notifications, para lograr una experiencia nativa en mobile; en el back, con Node.js, NestJS, Kotlin y AWS, sobre arquitectura hexagonal, DDD y eventos. Y llevo la IA al día a día del desarrollo con agentes, Spec-kit y MCP, midiendo su impacto.",
     "kpi": "14+",
     "kpiLabel": "años construyendo producto",
     "tags": [
       "React",
       "TypeScript",
+      "PWA",
       "Node.js",
       "NestJS",
       "Kotlin",
@@ -511,6 +601,7 @@ export const CHAPTERS: Chapter[] = [
         "items": [
           "React, TypeScript, Next, TanStack Query, Redux / RTK y Zustand. También Svelte, Angular y LitElement.",
           "Micro frontends, PWA y Capacitor para compartir código entre web y mobile.",
+          "Progressive Web Apps con service workers y push notifications, para una experiencia nativa en mobile.",
           "Design systems con Storybook, Tailwind CSS, shadcn, CSS Modules y SASS, con animaciones y diseño responsive.",
           "Vite y Webpack para el build."
         ]
@@ -537,7 +628,7 @@ export const CHAPTERS: Chapter[] = [
         "heading": "IA aplicada al desarrollo",
         "items": [
           "Spec Driven Development con Spec-kit, MCP, sub-agentes e ingeniería de contexto.",
-          "OpenCode, Engram, GitHub Copilot y Gemini, con skills, hooks y reglas propias.",
+          "OpenCode, Claude Code, Cursor, Engram, GitHub Copilot y Gemini, con skills, hooks, reglas propias, RAG, evals y respuestas determinísticas.",
           "Siempre midiendo el impacto con métricas DORA."
         ]
       },
