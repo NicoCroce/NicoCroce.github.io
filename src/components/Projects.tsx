@@ -1,8 +1,11 @@
 import { PROJECTS, WRITING } from '../data/projects';
+import { track } from '../analytics';
 
-function ExternalLink({ href, children, className }: { href: string; children: React.ReactNode; className?: string }) {
+type LinkProps = { href: string; children: React.ReactNode; className?: string; event: Record<string, string> };
+
+function ExternalLink({ href, children, className, event }: LinkProps) {
   return (
-    <a className={className} href={href} target="_blank" rel="noreferrer">
+    <a className={className} href={href} target="_blank" rel="noreferrer" onClick={() => track('link_proyecto', event)}>
       {children}
       <span aria-hidden="true"> ↗</span>
       <span className="sr-only"> (se abre en una pestaña nueva)</span>
@@ -40,7 +43,7 @@ export function Projects() {
             <ul className="project__links">
               {project.links.map((link) => (
                 <li key={link.href}>
-                  <ExternalLink className="pill" href={link.href}>
+                  <ExternalLink className="pill" href={link.href} event={{ proyecto: project.name, link: link.label }}>
                     {link.label}
                   </ExternalLink>
                 </li>
@@ -55,7 +58,7 @@ export function Projects() {
         <ul>
           {WRITING.map((post) => (
             <li key={post.href}>
-              <ExternalLink href={post.href}>{post.label}</ExternalLink>
+              <ExternalLink href={post.href} event={{ proyecto: 'Publicación', link: post.href }}>{post.label}</ExternalLink>
             </li>
           ))}
         </ul>

@@ -3,6 +3,7 @@ import { ChapterView } from './components/ChapterView';
 import { Glow } from './components/Glow';
 import { Projects } from './components/Projects';
 import { useReducedMotion } from './hooks/useReducedMotion';
+import { track } from './analytics';
 
 const EMAIL = 'ingcrocenicolas@outlook.com';
 const LINKEDIN = 'https://www.linkedin.com/in/nicol%C3%A1s-croce-05160260';
@@ -47,9 +48,9 @@ export function App() {
           —¿Y ahora? <em>Hablemos.</em>
         </p>
         <ul className="closing__links">
-          <li><a href={`mailto:${EMAIL}`}>{EMAIL}</a></li>
-          <li><a href={LINKEDIN} target="_blank" rel="noreferrer">LinkedIn</a></li>
-          <li><a href={GITHUB} target="_blank" rel="noreferrer">GitHub</a></li>
+          <li><a href={`mailto:${EMAIL}`} onClick={() => track('contacto', { canal: 'mail' })}>{EMAIL}</a></li>
+          <li><a href={LINKEDIN} target="_blank" rel="noreferrer" onClick={() => track('contacto', { canal: 'linkedin' })}>LinkedIn</a></li>
+          <li><a href={GITHUB} target="_blank" rel="noreferrer" onClick={() => track('contacto', { canal: 'github' })}>GitHub</a></li>
         </ul>
       </footer>
     </div>

@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react';
 import type { Chapter } from '../data/chapters';
 import { useTypingProgress } from '../hooks/useTypingProgress';
+import { track } from '../analytics';
 
 type Props = { chapter: Chapter; index: number; reducedMotion: boolean };
 
@@ -50,7 +51,10 @@ export function ChapterView({ chapter, index, reducedMotion }: Props) {
             className="more"
             aria-expanded={open}
             aria-controls={detailId}
-            onClick={() => setOpen((v) => !v)}
+            onClick={() => {
+              if (!open) track('ver_mas', { capitulo: chapter.title });
+              setOpen(!open);
+            }}
           >
             {open ? 'Ver menos' : 'Ver más'}
           </button>
