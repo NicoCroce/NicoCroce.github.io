@@ -17,7 +17,6 @@ export function App() {
       <Glow still={reducedMotion} />
 
       <header className="topbar">
-        <span className="topbar__name">Nicolás Croce</span>
         <nav className="topbar__nav" aria-label="Secciones">
           <a href="#historia">Una entrevista en {CHAPTERS.length} preguntas</a>
           <a href="#proyectos">Proyectos</a>
@@ -31,7 +30,7 @@ export function App() {
           <em>sobre vos.</em>
         </h1>
         <p className="hero__lead">
-          Soy Nicolás Croce. Engineering Manager, desarrollador full stack y alguien que se toma en serio la IA
+          Soy <strong>Nicolás Croce</strong>. Engineering Manager, desarrollador full stack y alguien que se toma en serio la IA
           aplicada. Bajá: te lo cuento como en una charla.
         </p>
       </section>

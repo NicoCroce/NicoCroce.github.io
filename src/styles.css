@@ -105,8 +105,9 @@ a:hover {
   padding-bottom: 28px;
   font-size: 14px;
 }
-.topbar__name {
+.hero__lead strong {
   font-weight: 600;
+  color: var(--ink);
 }
 .topbar__nav {
   display: flex;
